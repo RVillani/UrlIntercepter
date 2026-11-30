@@ -19,10 +19,10 @@ Clicking a link in another app (Discord, email, a PDF…) normally loads the pag
 
 ## Install
 
-1. Put the folder where you want to keep it, then run `Install.cmd`. It compiles `UrlIntercepter.exe` with the C# compiler that ships with Windows (.NET Framework 4) and registers it for the current user. You don't need admin rights.
+1. Clone with `git clone --recurse-submodules https://github.com/RVillani/UrlIntercepter.git` (the UI code is the [FluentUI](https://github.com/RVillani/FluentUI) submodule; in an existing clone run `git submodule update --init`), then run `Install.cmd`. It compiles `UrlIntercepter.exe` with the C# compiler that ships with Windows (.NET Framework 4) and registers it for the current user. You don't need admin rights.
 2. Open **Settings → Apps → Default apps → URL Intercepter** and set **HTTP** and **HTTPS** to it. Windows doesn't let scripts change this setting, so you have to do it by hand.
 
-Run `Install.cmd` again after editing the `.cs` files or moving the folder. `FluentUI.cs` holds the reusable UI parts (backdrop, themes, icon buttons, icons, settings file); `UrlIntercepter.cs` holds the app.
+Run `Install.cmd` again after editing the `.cs` files or moving the folder. `FluentUI/FluentUI.cs` holds the reusable UI parts (backdrop, themes, icon buttons, icons, settings file); `UrlIntercepter.cs` holds the app.
 
 ## Uninstall
 

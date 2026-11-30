@@ -3,10 +3,10 @@ rem Builds UrlIntercepter.exe from this folder and registers it as a link handle
 rem Run it again after editing the .cs files or moving the folder.
 
 set "SOURCE=%~dp0UrlIntercepter.cs"
-set "UI=%~dp0FluentUI.cs"
+set "UI=%~dp0FluentUI\FluentUI.cs"
 set "EXE=%~dp0UrlIntercepter.exe"
 for %%F in ("%SOURCE%" "%UI%") do if not exist %%F (
-    echo %%~nxF not found next to this file.
+    echo %%~F not found. If it is FluentUI\FluentUI.cs, run: git submodule update --init
     pause
     exit /b 1
 )
